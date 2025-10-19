@@ -1,0 +1,65 @@
+html{
+    font-style: Arial;
+    text-align: center;
+}
+
+body{
+background-color: lightcyan;
+}
+
+header,footer{
+background-color: steelblue;
+color: white;
+padding: 10px;
+}
+
+article{
+    padding-top:40px;
+    margin: 1%;
+}
+
+@media (min-width: 800px) {
+  article {
+    width: 30%;      
+    display: inline-block;
+    vertical-align: top; 
+  }
+}
+
+@media (max-width: 799px) {
+  article {
+    width: 98%;       
+    display: block;
+  }
+}
+
+#one{
+background-color: dodgerblue;
+}
+
+#two{
+background-color: limegreen;
+}
+
+#three{
+background-color: darkorchid;
+}
+
+img{
+    width: 70%;
+}
+p{
+    padding: 20px;
+}
+
+table {
+  width: 70%;
+  margin: 0 auto;
+  border: 1px solid SteelBlue;
+  border-collapse: collapse;
+}
+
+tr:hover {
+  background-color: SteelBlue;
+  color: white;
+}
